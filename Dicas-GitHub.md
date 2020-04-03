@@ -8,3 +8,6 @@ git commit -m "first commit"
 git remote add origin https://github.com/UBI-proj-2020/comum.git
 git push -u origin master
 ```
+
+### Questões
+- devemos executar ```git init``` sempre, quando actualizamos quando já temos uma pasta .git?
