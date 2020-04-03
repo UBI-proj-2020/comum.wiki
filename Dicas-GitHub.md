@@ -1,4 +1,4 @@
-#### Criação de um repositório
+### Criação de um repositório
 Neste caso é criado um ficheiro README.md com conteúdo "# comum", que depois é carregado para o repositorio UBI-proj-2020/comum
 ```
 echo "# comum" >> README.md
