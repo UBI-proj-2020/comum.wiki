@@ -9,5 +9,7 @@ git remote add origin https://github.com/UBI-proj-2020/comum.git
 git push -u origin master
 ```
 
+Se o repositorio já existe e já tem ficheiros e queremos atualizar, usar o comando ```git remote set-url origin https://github.com/UBI-proj-2020/comum.git```
+
 ### Questões
 - devemos executar ```git init``` sempre, quando actualizamos quando já temos uma pasta .git?
