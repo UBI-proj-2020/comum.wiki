@@ -9,7 +9,7 @@ git remote add origin https://github.com/UBI-proj-2020/comum.git
 git push -u origin master
 ```
 
-### Repositorio ja existente
+### Repositorio ja existente, onde queremos adicionar novas coisas
 Se o repositorio já existe e já tem ficheiros e queremos atualizar, usar o comando
 
 ```
@@ -17,9 +17,14 @@ git add helloWorld
 git commit -m "bla bla bla"
 git push -u origin master
 ```
+### Repositorio ja existente, onde queremos atualizar coisas existentes
 
-sevnão criar novos ficheiros não por ```git add```
+```
+git commit -m "bla bla bla"
+git push -u origin master
+```
 
+se repositorio mudar de link, usar:
 ```git remote set-url origin https://github.com/UBI-proj-2020/comum.git
 git pull origin master
 ```
