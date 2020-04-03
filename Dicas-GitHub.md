@@ -1,3 +1,5 @@
+
+
 ### Carregamento de um ficheiro para um repositório
 Neste caso é criado um ficheiro README.md com conteúdo "# comum", que depois é carregado para o repositorio UBI-proj-2020/comum
 ```
@@ -24,10 +26,12 @@ git commit -m "bla bla bla"
 git push -u origin master
 ```
 
-se repositorio mudar de link, usar:
+### se repositorio mudar de link, usar:
 ```git remote set-url origin https://github.com/UBI-proj-2020/comum.git
 git pull origin master
 ```
+### Pull
+Antes de fazer pull. fazer sempre commit, para comparar diferenças entre remoto e local
 
-### Questões
+# Questões
 - devemos executar ```git init``` sempre, quando actualizamos quando já temos uma pasta .git?
