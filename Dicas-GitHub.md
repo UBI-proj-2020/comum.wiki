@@ -1,0 +1,10 @@
+# Criação de um repositório
+Neste caso é criado um ficheiro README.md com conteúdo "# comum", que depois é carregado para o repositorio UBI-proj-2020/comum
+```
+echo "# comum" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git remote add origin https://github.com/UBI-proj-2020/comum.git
+git push -u origin master
+```
